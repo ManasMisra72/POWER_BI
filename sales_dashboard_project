@@ -1,0 +1,33 @@
+# Sales Dashboard Project
+
+## 1. Data - Sales Table
+
+OrderID | Product | City | Year | Amount | Profit
+101 | Laptop | Delhi | 2024 | 50000 | 10000
+102 | Mobile | Gaur | 2024 | 20000 | 4000
+103 | Laptop | Delhi | 2023 | 45000 | 9000
+104 | Mobile | Lucknow | 2023 | 18000 | 3000
+105 | Tablet | Gaur | 2024 | 15000 | 2500
+
+## 2. DAX Codes - Is Project ke
+
+Total Sales = SUM(Sales[Amount])
+Total Profit = SUM(Sales[Profit])
+Total Orders = COUNT(Sales[OrderID])
+Average Sales = AVERAGE(Sales[Amount])
+Profit % = DIVIDE(SUM(Sales[Profit]), SUM(Sales[Amount])) * 100
+
+## 3. Dashboard me kya banega?
+
+1. Card - Total Sales
+2. Card - Total Profit
+3. Bar Chart - Sales by City
+4. Bar Chart - Sales by Year
+5. Slicer - Year Wise Filter
+6. Table - Top Products
+
+## 4. Is Project se kya seekha?
+
+- Data ko clean karna
+- DAX se calculation karna
+- Dashboard banana
