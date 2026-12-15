@@ -1,0 +1,76 @@
+# Power BI - Basic Topics (1 to 15) With Code
+
+1. Introduction to Power BI
+   - Power BI is used to make Dashboard and Reports from Data.
+   - Code: No Code
+
+2. Power Query / Data Cleaning
+   - To clean dirty data, remove blank rows and change data type.
+   - Code: Remove Blank Rows in Power Query
+
+3. Data Modeling
+   - To connect two or more tables with Relationship.
+   - Code: Sales[ProductID] -> Product[ProductID]
+
+4. DAX - Data Analysis Expressions
+   - DAX is used for calculation in Power BI.
+   - Code: Total Sales = SUM(Sales[Amount])
+
+5. Visualization
+   - To make Charts, Graphs, Cards and Slicers.
+   - Code: Bar Chart -> Sales by Year
+
+6. Filters and Slicers
+   - To filter data, like Year wise, City wise.
+   - Code: Slicer -> Sales[Year]
+
+7. Power BI Service
+   - To share Dashboard online with others.
+   - Code: Publish -> My Workspace
+
+8. DAX Functions
+   - SUM, AVERAGE, COUNT, CALCULATE, FILTER
+   - Code: Total Profit = SUM(Sales[Profit])
+
+9. Dashboard vs Report
+   - Report has many pages, Dashboard is single page summary.
+   - Code: Pin Visual to Dashboard
+
+10. My Projects
+    - Hostel Management System
+    - Sales Dashboard
+    - College Dashboard
+    - World Data Dashboard
+    - Code: Hostel Fees = SUM(Hostel[Fees])
+
+11. Data Types
+    - Number, Text, Date - Data kis type ka hai.
+    - Code: Change Type -> Sales[Date] = Date
+
+12. Import vs Direct Query
+    - Import - Data ko Power BI me laana.
+    - Direct Query - Data ko seedha Server se dekhna.
+    - Code: Get Data -> SQL Server
+
+13. Sorting and Grouping
+    - Data ko A-Z ya chhota-bada karna.
+    - Code: Sort by -> Sales[Amount] Descending
+
+14. Conditional Formatting
+    - Zyada Sale wale ko Green, Kam wale ko Red karna.
+    - Code: If Sales > 50000 then Green else Red
+
+15. Export and Publish
+    - Dashboard ko PDF me nikalna aur dusre ko bhejna.
+    - Code: File -> Export -> PDF
+
+# Sales Dashboard - All Codes
+
+1. Total Sales = SUM(Sales[Amount])
+2. Total Profit = SUM(Sales[Profit])
+3. Total Orders = COUNT(Sales[OrderID])
+4. Average Sales = AVERAGE(Sales[Amount])
+5. Sales in 2024 = CALCULATE(SUM(Sales[Amount]), Sales[Year] = 2024)
+6. Profit % = DIVIDE(SUM(Sales[Profit]), SUM(Sales[Amount])) * 100
+7. Max Sales = MAX(Sales[Amount])
+8. Min Sales = MIN(Sales[Amount])
